@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head> 
+    <meta charset="UTF-8"> 
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+    <title>Bootstrap Complete Lab</title> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"> 
+</head>
+
+<body style="background-color: #e6f7f7;">
+
+    <nav class="navbar navbar-expand-lg" style="background-color: #31cadb;">
+     <div class="container">
+
+        <a class="navbar-brand" href="#">MySite</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">About</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                        Services
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Web Design</a></li>
+                        <li><a class="dropdown-item" href="#">Development</a></li>
+                        <li><a class="dropdown-item" href="#">SEO</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact</a>
+                </li>
+            </ul>
+
+            <form class="d-flex">
+                <input class="form-control me-2" type="search" placeholder="Search">
+                <button class="btn btn-outline-primary" type="submit">Search</button>
+            </form>
+
+        </div>
+    </div>
+    </nav>
+   
+     <div class="container mt-5"> 
+        <h2 class="mb-3">Bootstrap Buttons</h2>
+        <button class="btn btn-primary">Primary</button> 
+        <button class="btn btn-secondary">Secondary</button> 
+        <button class="btn btn-success">Success</button> 
+        <button class="btn btn-danger">Danger</button>
+        <button class="btn btn-warning">Warning</button>
+        <button class="btn btn-info">Info</button>
+        <br><br>
+         <button class="btn btn-primary btn-lg">Large Button</button>
+        <button class="btn btn-success btn-sm">Small Button</button>
+    <br><br>
+    <button class="btn btn-danger" disabled>Disabled Button</button>
+ </div>
+
+  <div class="container mt-5"> 
+        <h2 class="mb-3">Bootstrap Grid System</h2> 
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg-3 bg-primary text-white p-4">Column 1</div> 
+            <div class="col-12 col-md-6 col-lg-3 bg-secondary text-white p-4">Column 2</div> 
+            <div class="col-12 col-md-6 col-lg-3 bg-warning text-dark p-4">Column 3</div> 
+            <div class="col-12 col-md-6 col-lg-3 bg-info text-white p-4">Column 4</div>
+        </div>
+    </div>
+   
+    <div class="container mt-5">
+    <h2 class="mb-4">Registration Form</h2>
+
+    <form>
+
+        <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control is-valid" placeholder="Enter your name">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control is-invalid" placeholder="Enter your email">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control" placeholder="Enter password">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Confirm Password</label>
+            <input type="password" class="form-control" placeholder="Confirm password">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Gender</label><br>
+
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="gender">
+                <label class="form-check-label">Male</label>
+            </div>
+
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="gender">
+                <label class="form-check-label">Female</label>
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Hobbies</label><br>
+
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox">
+                <label class="form-check-label">Reading</label>
+            </div>
+
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox">
+                <label class="form-check-label">Sports</label>
+            </div>
+
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox">
+                <label class="form-check-label">Painting</label>
+            </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+        <button type="reset" class="btn btn-secondary">Reset</button>
+
+    </form>
+</div>
+
+ <div class="container mt-5">
+    <div class="row">
+        <div class="col-md-4 mb-4"> 
+            <div class="card"> 
+                <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjN8fHN0dWRlbnR8ZW58MHx8MHx8fDA%3D" 
+                class="card-img-top" alt="Image 1">
+
+                <div class="card-body">
+                    <h5 class="card-title">Student Card</h5> 
+                    <p class="card-text">This is a simple card example using Bootstrap.</p>
+                    <a href="#" class="btn btn-primary">Read More</a>
+            </div>
+        </div>
+    </div>
+        <div class="col-md-4 mb-4"> 
+            <div class="card"> 
+                <img src="https://images.unsplash.com/photo-1504275107627-0c2ba7a43dba?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fHNjaG9vbHxlbnwwfHwwfHx8MA%3D%3D" 
+                class="card-img-top" alt="Image 2">
+                <div class="card-body">
+                    <h5 class="card-title">Teacher Card</h5> 
+                    <p class="card-text">This is another card example using Bootstrap.</p>
+                    <a href="#" class="btn btn-primary">Read More</a>
+            </div>
+        </div>
+    </div>
+        <div class="col-md-4 mb-4">
+            <div class="card"> 
+                <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y291cnNlfGVufDB8fDB8fHww" 
+                class="card-img-top" alt="Image 3">
+                <div class="card-body">
+                    <h5 class="card-title">Course Card</h5>
+                    <p class="card-text">This card represents a course offered.</p>
+                    <a href="#" class="btn btn-primary">Enroll Now</a>
+                    </div>
+                    </div>
+                    </div>
+                    </div>
+              <div class="container mt-5">
+
+    <h2>Bootstrap Alerts</h2>
+
+
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        This is a success alert!
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+
+    
+    <div class="alert alert-warning alert-dismissible fade show" role="alert">
+        This is a warning alert!
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+
+
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+        This is an error alert!
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+
+    <hr>
+
+   
+    <button class="btn btn-primary" onclick="showAlert()">Click to Show Alert</button>
+
+
+    <div id="myAlert" class="alert alert-info alert-dismissible fade show mt-3 d-none" role="alert">
+        This alert appeared after clicking the button!
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+
+</div>
+
+<script>
+function showAlert() {
+    document.getElementById("myAlert").classList.remove("d-none");
+}
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+      <footer class="text-dark text-center p-3 mt-5" style="background-color: #31cadb;">
+        © 2026 MySite | Bootstrap Lab Project 
+    </footer>
+</body>
+</html>
+   
